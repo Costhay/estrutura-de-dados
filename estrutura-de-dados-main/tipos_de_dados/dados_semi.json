@@ -1,0 +1,22 @@
+[
+    {
+        "Nome": "Ana",
+        "Idade": 16,
+        "Cidade": "S\u00e3o Caetano do Sul"
+    },
+    {
+        "Nome": "Bruno",
+        "Idade": 18,
+        "Cidade": "Vancouver"
+    },
+    {
+        "Nome": "L\u00e9rio",
+        "Idade": 17,
+        "Cidade": "Assis - It\u00e1lia"
+    },
+    {
+        "Nome": "Pezzolato",
+        "Idade": 18,
+        "Cidade": "S\u00e3o Pedro"
+    }
+]
